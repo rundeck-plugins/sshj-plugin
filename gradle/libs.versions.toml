@@ -1,13 +1,13 @@
 [versions]
-sshj = "0.41.2"
-asnOne = "0.6.0"
+sshj = "0.50.0"
+asnOne = "0.8.0"
 # bcprov and bcpkix don't always cut releases in lockstep -- bcprov-jdk18on
 # has shipped 1.85.2 but bcpkix-jdk18on's latest is still 1.85 (confirmed
 # against Maven Central's metadata), so these must be tracked independently
 # rather than sharing one version, or a routine bump to one breaks resolution
 # of the other. See rundeck-plugins/sshj-plugin#154.
 bcprovVersion = "1.85.2"
-bcpkixVersion = "1.86"
+bcpkixVersion = "1.87"
 expectit = "0.9.0"
 commonsIo = "2.22.0"
 rundeckCore = "7.0.0-alpha1-20261211"
@@ -15,9 +15,9 @@ slf4j = "2.0.20"
 junit = "4.13.2"
 groovy = "4.0.33"
 spock = "2.4-groovy-4.0"
-byteBuddy = "1.18.14"
+byteBuddy = "1.18.17-jdk5"
 objenesis = "3.6"
-axionRelease = "1.21.4"
+axionRelease = "1.21.5"
 # Security overrides for transitive dependencies
 commonsLang3 = "3.22.0"
 
